@@ -1,0 +1,30 @@
+{
+  "name": "web3-hardhat-minimal",
+  "version": "1.0.0",
+  "description": "Minimal Hardhat + Web3.js loyiha: deploy va interact",
+  "main": "index.js",
+  "scripts": {
+    "node": "hardhat node",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "interact": "node scripts/interact.js"
+  },
+  "keywords": [
+    "hardhat",
+    "web3",
+    "solidity",
+    "localhost",
+    "metamask"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "web3": "^4.12.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "ethers": "^6.13.2",
+    "hardhat": "^2.22.16"
+  }
+}
